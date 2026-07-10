@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <Vengeance_Chance>Revenge raider selection chance: {0}</Vengeance_Chance>
+  <Vengeance_Repeated>Vengeance raiders can declare vengeance repeatedly</Vengeance_Repeated>
+  <Vengeance_Max>Maximum amount of stored vengeance pawns: {0}</Vengeance_Max>
+
+  <Vengeance_Sworn1>{0} swears vengeance</Vengeance_Sworn1>
+  <Vengeance_SwornDesc1>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc1>
+  <Vengeance_Returns1>{0} returns.</Vengeance_Returns1>
+  <Vengeance_ReturnsDesc1>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc1>
+
+  <Vengeance_Sworn2>{0} swears vengeance</Vengeance_Sworn2>
+  <Vengeance_SwornDesc2>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc2>
+  <Vengeance_Returns2>{0} returns.</Vengeance_Returns2>
+  <Vengeance_ReturnsDesc2>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc2>
+
+  <Vengeance_Sworn3>{0} swears vengeance</Vengeance_Sworn3>
+  <Vengeance_SwornDesc3>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc3>
+  <Vengeance_Returns3>{0} returns.</Vengeance_Returns3>
+  <Vengeance_ReturnsDesc3>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc3>
+
+  <Vengeance_Sworn4>{0} swears vengeance</Vengeance_Sworn4>
+  <Vengeance_SwornDesc4>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc4>
+  <Vengeance_Returns4>{0} returns.</Vengeance_Returns4>
+  <Vengeance_ReturnsDesc4>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc4>
+
+  <Vengeance_Sworn5>{0} swears vengeance</Vengeance_Sworn5>
+  <Vengeance_SwornDesc5>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc5>
+  <Vengeance_Returns5>{0} returns.</Vengeance_Returns5>
+  <Vengeance_ReturnsDesc5>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc5>
+
+  <Vengeance_Sworn6>{0} swears vengeance</Vengeance_Sworn6>
+  <Vengeance_SwornDesc6>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc6>
+  <Vengeance_Returns6>{0} returns.</Vengeance_Returns6>
+  <Vengeance_ReturnsDesc6>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc6>
+
+  <Vengeance_Sworn7>{0} swears vengeance</Vengeance_Sworn7>
+  <Vengeance_SwornDesc7>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc7>
+  <Vengeance_Returns7>{0} returns.</Vengeance_Returns7>
+  <Vengeance_ReturnsDesc7>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc7>
+
+  <Vengeance_Sworn8>{0} swears vengeance</Vengeance_Sworn8>
+  <Vengeance_SwornDesc8>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc8>
+  <Vengeance_Returns8>{0} returns.</Vengeance_Returns8>
+  <Vengeance_ReturnsDesc8>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc8>
+
+  <Vengeance_Sworn9>{0} swears vengeance</Vengeance_Sworn9>
+  <Vengeance_SwornDesc9>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc9>
+  <Vengeance_Returns9>{0} returns.</Vengeance_Returns9>
+  <Vengeance_ReturnsDesc9>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc9>
+
+  <Vengeance_Sworn10>{0} swears vengeance</Vengeance_Sworn10>
+  <Vengeance_SwornDesc10>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at their settlement.</Vengeance_SwornDesc10>
+  <Vengeance_Returns10>{0} returns.</Vengeance_Returns10>
+  <Vengeance_ReturnsDesc10>{PAWN_nameDef} has returned with large forces after you slaughtered his previous crew. He eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc10>
+</LanguageData>
