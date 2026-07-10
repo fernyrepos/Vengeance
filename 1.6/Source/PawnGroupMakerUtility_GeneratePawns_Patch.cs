@@ -20,10 +20,7 @@ namespace Vengeance
                     State.RemoveVengeancePawn(pawn);
                     Find.WorldPawns.RemovePawn(pawn);
                     pawn.GetVengeanceData().isFleeingVengeance = false;
-                    if (!pawn.health.hediffSet.HasHediff(DefsOf.Vengeance_VengefulRage))
-                    {
-                        pawn.health.AddHediff(DefsOf.Vengeance_VengefulRage);
-                    }
+                    State.SetVengefulRage(pawn, State.ReturnRageSeverity);
                     yield return pawn;
                 }
             }

@@ -17,6 +17,17 @@
             <capacity>Consciousness</capacity>
             <offset>0.5</offset>
           </li>
+        </capMods>
+      </li>
+      <li>
+        <label>fleeing</label>
+        <minSeverity>0.5</minSeverity>
+        <painFactor>0.1</painFactor>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.5</offset>
+          </li>
           <li>
             <capacity>Moving</capacity>
             <offset>0.5</offset>
