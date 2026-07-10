@@ -48,6 +48,7 @@ namespace Vengeance
             }
             if (p.Spawned)
             {
+                p.GetLord()?.RemovePawn(p);
                 p.DeSpawn();
                 Find.WorldPawns.PassToWorld(p);
             }

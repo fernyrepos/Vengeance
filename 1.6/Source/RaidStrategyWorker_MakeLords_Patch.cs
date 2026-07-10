@@ -25,7 +25,7 @@ namespace Vengeance
                 foreach (var pawn in pawns)
                 {
                     var lord = pawn.GetLord();
-                    if (!State.activeVengeanceLords.Contains(lord))
+                    if (lord != null && !State.activeVengeanceLords.Contains(lord))
                     {
                         State.activeVengeanceLords.Add(lord);
                         foreach (var trans in lord.Graph.transitions)

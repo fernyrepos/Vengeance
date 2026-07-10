@@ -27,6 +27,14 @@ namespace Vengeance
             Scribe_Collections.Look(ref vengeancePawns, "vengeancePawns", LookMode.Reference);
             vengeancePawns ??= new List<Pawn>();
             vengeancePawns.RemoveAll(p => p.DestroyedOrNull());
+
+            Scribe_Collections.Look(ref activeVengeanceLords, "activeVengeanceLords", LookMode.Reference);
+            activeVengeanceLords ??= new List<Lord>();
+            activeVengeanceLords.RemoveAll(l => l == null);
+
+            Scribe_Collections.Look(ref triggeredLords, "triggeredLords", LookMode.Reference);
+            triggeredLords ??= new HashSet<Lord>();
+            triggeredLords.RemoveWhere(l => l == null);
         }
 
         public static void Clear()
@@ -40,6 +48,7 @@ namespace Vengeance
 
         public static Pawn GetVengeancePawn(this Faction faction)
         {
+            if (faction == null) return null;
             vengeancePawns.RemoveAll(p => p.Dead || p.Destroyed || p.IsPrisoner);
             var candidates = vengeancePawns.Where(p => p.Faction == faction && Find.WorldPawns.Contains(p)).ToList();
             return candidates.Any() ? candidates.RandomElement() : null;
@@ -80,7 +89,15 @@ namespace Vengeance
             }
             while (vengeancePawns.Count > VengeanceMod.settings.maxVengeancePawns)
             {
-                vengeancePawns.Remove(vengeancePawns.First(p => p != vengeancePawn));
+                var toRemove = vengeancePawns.First(p => p != vengeancePawn);
+                toRemove.GetVengeanceData().vengeanceCount = 0;
+                toRemove.GetVengeanceData().isFleeingVengeance = false;
+                var hediff = toRemove.health.hediffSet.GetFirstHediffOfDef(DefsOf.Vengeance_VengefulRage);
+                if (hediff != null)
+                {
+                    toRemove.health.RemoveHediff(hediff);
+                }
+                vengeancePawns.Remove(toRemove);
             }
             var index = data.vengeanceCount;
             Find.LetterStack.ReceiveLetter(

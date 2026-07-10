@@ -9,11 +9,12 @@ namespace Vengeance
     {
         public static void Postfix(Pawn ___pawn)
         {
-            if (State.vengeancePawns.Contains(___pawn))
+            var data = ___pawn.GetVengeanceData();
+            if (data.vengeanceCount > 0)
             {
                 State.RemoveVengeancePawn(___pawn);
-                ___pawn.GetVengeanceData().isFleeingVengeance = false;
-                ___pawn.GetVengeanceData().vengeanceCount = 0;
+                data.isFleeingVengeance = false;
+                data.vengeanceCount = 0;
                 var hediff = ___pawn.health.hediffSet.GetFirstHediffOfDef(DefsOf.Vengeance_VengefulRage);
                 if (hediff != null)
                 {
