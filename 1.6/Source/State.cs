@@ -14,7 +14,7 @@ namespace Vengeance
         public static HashSet<Lord> triggeredLords = new HashSet<Lord>();
         public static ConditionalWeakTable<IncidentParms, Pawn> activeRaidParms = new ConditionalWeakTable<IncidentParms, Pawn>();
         public static bool generatingRaid;
-        public const float ReturnRageSeverity = 0f;
+        public const float ReturnRageSeverity = 0.1f;
         public const float FleeRageSeverity = 0.5f;
 
         private static readonly ConditionalWeakTable<Pawn, VengeancePawnData> pawnData = new ConditionalWeakTable<Pawn, VengeancePawnData>();
