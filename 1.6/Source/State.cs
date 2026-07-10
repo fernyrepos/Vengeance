@@ -14,6 +14,8 @@ namespace Vengeance
         public static HashSet<Lord> triggeredLords = new HashSet<Lord>();
         public static ConditionalWeakTable<IncidentParms, Pawn> activeRaidParms = new ConditionalWeakTable<IncidentParms, Pawn>();
         public static bool generatingRaid;
+        public const float ReturnRageSeverity = 0f;
+        public const float FleeRageSeverity = 0.5f;
 
         private static readonly ConditionalWeakTable<Pawn, VengeancePawnData> pawnData = new ConditionalWeakTable<Pawn, VengeancePawnData>();
 
@@ -57,6 +59,17 @@ namespace Vengeance
         public static void RemoveVengeancePawn(Pawn p)
         {
             vengeancePawns.Remove(p);
+        }
+
+        public static void SetVengefulRage(Pawn pawn, float severity)
+        {
+            var hediff = pawn.health.hediffSet.GetFirstHediffOfDef(DefsOf.Vengeance_VengefulRage);
+            if (hediff == null)
+            {
+                pawn.health.AddHediff(DefsOf.Vengeance_VengefulRage);
+                hediff = pawn.health.hediffSet.GetFirstHediffOfDef(DefsOf.Vengeance_VengefulRage);
+            }
+            hediff.Severity = severity;
         }
 
         public static void TriggerVengeance(Lord lord)
@@ -106,10 +119,7 @@ namespace Vengeance
                 LetterDefOf.ThreatSmall,
                 vengeancePawn
             );
-            if (!vengeancePawn.health.hediffSet.HasHediff(DefsOf.Vengeance_VengefulRage))
-            {
-                vengeancePawn.health.AddHediff(DefsOf.Vengeance_VengefulRage);
-            }
+            SetVengefulRage(vengeancePawn, FleeRageSeverity);
             lord.RemovePawn(vengeancePawn);
             LordMaker.MakeNewLord(vengeancePawn.Faction, new LordJob_FleeVengeance(), vengeancePawn.Map, new List<Pawn> { vengeancePawn });
         }
