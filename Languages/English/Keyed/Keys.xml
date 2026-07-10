@@ -6,12 +6,12 @@
 
   <Vengeance_Sworn1>{0} swears vengeance</Vengeance_Sworn1>
   <Vengeance_SwornDesc1>{PAWN_nameDef} is outraged at the slaughter of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away, assuring you that {PAWN_pronoun} will be back with greater forces after reporting the incident back at {PAWN_possessive} settlement.</Vengeance_SwornDesc1>
-  <Vengeance_Returns1>{0} returns.</Vengeance_Returns1>
+  <Vengeance_Returns1>{0} is back for revenge.</Vengeance_Returns1>
   <Vengeance_ReturnsDesc1>{PAWN_nameDef} has returned with large forces after you slaughtered {PAWN_possessive} previous crew. {PAWN_pronoun} eyes your colony and reminds the troops about what you did to the previous raiding party. They are attacking immediately.</Vengeance_ReturnsDesc1>
 
   <Vengeance_Sworn2>{0} swears vengeance again</Vengeance_Sworn2>
   <Vengeance_SwornDesc2>{PAWN_nameDef} is apalled by your refusal to fall at the hands of {PAWN_possessive} faction. {PAWN_pronoun} is sprinting away again, assuring you that {PAWN_pronoun} will be back with further forces after reporting their failure back at {PAWN_possessive} settlement.</Vengeance_SwornDesc2>
-  <Vengeance_Returns2>{0} is back.</Vengeance_Returns2>
+  <Vengeance_Returns2>{0} returns.</Vengeance_Returns2>
   <Vengeance_ReturnsDesc2>{PAWN_nameDef} has returned once again. While {PAWN_possessive} previous raid failed, they are determined to get rid of you this time. {PAWN_pronoun} addresses the troops, reminding them that this is {PAWN_possessive} second time attempting this punishment. They are attacking immediately.</Vengeance_ReturnsDesc2>
 
   <Vengeance_Sworn3>{0} is not impressed</Vengeance_Sworn3>
