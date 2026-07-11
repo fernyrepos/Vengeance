@@ -66,8 +66,7 @@ namespace Vengeance
             var hediff = pawn.health.hediffSet.GetFirstHediffOfDef(DefsOf.Vengeance_VengefulRage);
             if (hediff == null)
             {
-                pawn.health.AddHediff(DefsOf.Vengeance_VengefulRage);
-                hediff = pawn.health.hediffSet.GetFirstHediffOfDef(DefsOf.Vengeance_VengefulRage);
+                hediff = pawn.health.AddHediff(DefsOf.Vengeance_VengefulRage);
             }
             hediff.Severity = severity;
         }
