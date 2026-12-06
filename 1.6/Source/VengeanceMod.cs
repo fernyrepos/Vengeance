@@ -11,7 +11,7 @@ namespace Vengeance
         public VengeanceMod(ModContentPack pack) : base(pack)
         {
             settings = GetSettings<VengeanceSettings>();
-            new Harmony("VengeanceMod").PatchAll();
+            new Harmony("VengeanceMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override void DoSettingsWindowContents(Rect inRect)
